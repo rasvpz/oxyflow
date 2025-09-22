@@ -379,6 +379,70 @@
     animation: fadeInUp 1s ease-in-out;
   }
 
+/* Section Styling */
+.why-choose-us .section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #1a3a5e; /* Oxy Flo primary color */
+  position: relative;
+  display: inline-block;
+}
+.why-choose-us .section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: #f5a623; /* accent color */
+}
+
+/* Feature Box */
+.feature-box {
+  border-radius: 12px;
+  background: #fff;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+.feature-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(135deg, #ffffff, #f8f9fa);
+}
+
+/* Icon Style */
+.icon-wrap {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #e84c3d; /* secondary */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: background 0.4s eas
+}
+.feature-box:hover .icon-wrap {
+  background: #f5a623; /* accent */
+}
+
+/* Title */
+.feature-box .part-title {
+  color: #1a3a5e;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+/* Paragraph */
+.feature-box p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
   @keyframes fadeInUp {
     from {
       opacity: 0;
@@ -645,6 +709,82 @@
             </div>
         </div>
     </section>
+<section class="py-5 bg-light why-choose-us">
+  <div class="container text-center">
+
+    <!-- Section Heading -->
+    <h6 class="text-uppercase font-weight-bold text-danger mb-2">Why Choose Oxy Flo</h6>
+    <h2 class="section-title mb-5">Six Reasons People Trust Our Roofings</h2>
+
+    <div class="row">
+      <!-- Quality Material -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-award fa-2x"></i>
+          </div>
+          <h5 class="part-title">Premium Materials</h5>
+          <p>We use industrial-grade, certified roofing sheets that withstand heavy rains, heat, and time.</p>
+        </div>
+      </div>
+
+      <!-- Accredited -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-check-circle fa-2x"></i>
+          </div>
+          <h5 class="part-title">Trusted & Accredited</h5>
+          <p>Oxy Flo is recognized for its excellence, building roofs that meet and exceed global standards.</p>
+        </div>
+      </div>
+
+      <!-- Trained Workers -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-user-cog fa-2x"></i>
+          </div>
+          <h5 class="part-title">Skilled Workforce</h5>
+          <p>Our experienced team ensures every roofing project is installed with precision and care.</p>
+        </div>
+      </div>
+
+      <!-- Time Availability -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-clock fa-2x"></i>
+          </div>
+          <h5 class="part-title">On-Time Delivery</h5>
+          <p>We keep our promises — delivering roofing projects promptly without cutting corners.</p>
+        </div>
+      </div>
+
+      <!-- Quick Response -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-headset fa-2x"></i>
+          </div>
+          <h5 class="part-title">Quick Response</h5>
+          <p>From first call to final handover, our support team is always ready to assist you quickly.</p>
+        </div>
+      </div>
+
+      <!-- Warranty -->
+      <div class="col-md-4 mb-4">
+        <div class="feature-box h-100 p-4 shadow-sm">
+          <div class="icon-wrap mb-3">
+            <i class="fas fa-shield-alt fa-2x"></i>
+          </div>
+          <h5 class="part-title">1 Year Warranty</h5>
+          <p>Every roofing project comes with a one-year warranty for your safety and peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
     <!-- Testimonials Section -->
     <section id="testimonials" class="testimonials-section">
