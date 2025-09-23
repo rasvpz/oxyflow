@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Oxy Flo - The Story Behind Our Premium Roofing</title>
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1a3a5e;
+            --secondary-color: #e84c3d;
+            --accent-color: #f5a623;
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-color);
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+        /* Header & Navigation */
+        .navbar {
+            background-color: rgba(26, 58, 94, 0.95) !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: white !important;
+        }
+        .navbar-brand span {
+            color: var(--accent-color);
+        }
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 0.5rem;
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+        /* Section Styling */
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        /* Hero Section */
+        .about-hero {
+            background: linear-gradient(rgba(26, 58, 94, 0.9), rgba(26, 58, 94, 0.9)), url('https://hansons.com/wp-content/uploads/2020/04/residential-roofing-700x400.jpg') center/cover no-repeat;
+            color: white;
+            padding: 8rem 0;
+            text-align: center;
+        }
+        .about-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        .about-hero p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+        }
+        /* Founder Section */
+        .founder-section {
+            padding: 5rem 0;
+            background-color: var(--light-color);
+        }
+        .founder-img {
+            border-radius: 50%;
+            border: 5px solid var(--accent-color);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 300px;
+            margin-bottom: 2rem;
+        }
+        .founder-card {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+            border-left: 4px solid var(--secondary-color);
+        }
+        .founder-card h3 {
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+        }
+        .founder-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        /* Vision & Mission */
+        .vision-mission {
+            padding: 5rem 0;
+            background-color: var(--primary-color);
+            color: white;
+        }
+        .vm-card {
+            border: none;
+            border-radius: 15px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        .vm-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        .vm-icon {
+            color: var(--accent-color);
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        .vm-card h3 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+        .vm-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 5rem 0;
+            background-color: var(--light-color);
+        }
+        .testimonial-card {
+            border: none;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            background-color: white;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .testimonial-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: #555;
+        }
+        .client-info {
+            display: flex;
+            align-items: center;
+        }
+        .client-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+            border: 3px solid var(--accent-color);
+        }
+        .client-name {
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+        .client-role {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .quote-icon {
+            color: var(--accent-color);
+            font-size: 2rem;
+            opacity: 0.2;
+            margin-bottom: 1rem;
+        }
+        /* Experience Cards */
+        .experience-section {
+            padding: 5rem 0;
+            background-color: var(--light-color);
+        }
+        .experience-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        .experience-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        .experience-img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .experience-body {
+            padding: 1.5rem;
+        }
+        .experience-title {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .experience-desc {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .experience-badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        .footer-logo span {
+            color: var(--accent-color);
+        }
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            margin-right: 1rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .social-icons a:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+        .copyright {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+            .about-hero p {
+                font-size: 1.2rem;
+            }
+            .founder-img {
+                max-width: 200px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .vm-card {
+                padding: 1.5rem;
+            }
+            .testimonial-card {
+                padding: 1.5rem;
+            }
+            .experience-card {
+                margin-bottom: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation (Same as homepage) -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Oxy<span>Flo</span></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="parts.html">Parts & Materials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="testimonials.html">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>The Oxy Flo Story</h1>
+            <p>From Three Successful Ventures to One Uncompromising Promise: Premium Roofing Built on Integrity.</p>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="founder-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-left mb-5 mb-lg-0">
+                    <h2 class="section-title">Meet Our Founder</h2>
+                    <img src="https://placehold.co/600x600/1a3a5e/f5a623?text=Mr.+Safar+Iqbal" alt="Mr. Safar Iqbal, Founder of Oxy Flo" class="founder-img img-fluid">
+                    <p class="lead">Mr. Safar Iqbal is not just a roofing expert; he is a seasoned entrepreneur with a proven track record of building successful businesses.</p>
+                        <p  class="lead">His legacy isn't just measured in profits, but in the trust he built over decades. That same trust is now the foundation of Oxy Flo.</p>
+                
+                </div>
+                <div class="col-lg-6">
+                    <div class="founder-card">
+                        <h3>A Legacy of Excellence</h3>
+                        <p>Before launching Oxy Flo, Mr. Safar Iqbal successfully founded and led three thriving businesses in the construction and materials sector. Each venture taught him invaluable lessons about quality, customer trust, operational efficiency, and the critical importance of integrity in every transaction.</p>
+                        <p>He witnessed firsthand the shortcomings of the industry—cut corners, poor communication, and subpar materials. He saw the frustration of homeowners and businesses who were left with roofs that didn't last.</p>
+                        <p>These experiences didn't just inform his business sense; they ignited a passion. He realized his true calling wasn't just to run another company, but to create something fundamentally different: a brand built on a single, unwavering promise—uncompromising quality and absolute transparency. Oxy Flo is the culmination of that dream.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section class="vision-mission">
+        <div class="container">
+            <h2 class="section-title text-center text-white">Our Vision & Mission</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="vm-card">
+                        <i class="fas fa-eye vm-icon"></i>
+                        <h3>Our Vision</h3>
+                        <p class="text-left">To be the most trusted and respected roofing brand in the region, synonymous with unparalleled quality, innovation, and customer satisfaction. We envision a future where every roof we install is not just a shelter, but a testament to enduring excellence and a source of pride for its owner for generations. And Oxy Flo is the natural evolution of his dedication</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="vm-card">
+                        <i class="fas fa-bullseye vm-icon"></i>
+                        <h3>Our Mission</h3>
+                        <p class="text-left">To deliver premium stone-coated roofing solutions and exceptional service by leveraging our founder's decades of industry experience, using only the highest-grade materials, employing a skilled and certified workforce, and maintaining transparent, honest communication with every client—from the first inquiry to the final handover and beyond.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (About Founder) -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title text-center">Trusted by Industry Leaders</h2>
+            <p class="text-center mb-5" style="font-size: 1.2rem; color: #666;">Hear what respected peers and clients say about Mr. Safar Iqbal's leadership and the values he brings to Oxy Flo.</p>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"I've known Safar for over a decade. He ran 'Elite Construction' and 'ProBuild Materials' with an integrity that was rare. When he told me he was launching a new roofing venture, I knew it would be different. He doesn't just sell a product; he sells peace of mind. Oxy Flo is the natural evolution of his dedication."</p>
+                        <div class="client-info">
+                            <img src="https://placehold.co/100x100/e84c3d/ffffff?text=MR" alt="Michael Reynolds" class="client-avatar">
+                            <div>
+                                <div class="client-name">Muhammed R.</div>
+                                <div class="client-role">Former Business Partner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"Safar's previous company was my go-to for high-end commercial projects. When I heard he was starting Oxy Flo, I immediately called him. His reputation for quality and reliability is unmatched. I've never had a project go wrong with him. Oxy Flo isn't a new company; it's a new chapter in a legacy of excellence."</p>
+                        <div class="client-info">
+                            <img src="https://placehold.co/100x100/f5a623/ffffff?text=JS" alt="Jessica Smith" class="client-avatar">
+                            <div>
+                                <div class="client-name">Jesy S.</div>
+                                <div class="client-role">Property Developer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"I was skeptical about trying a new roofing brand. But when I learned about Safar's history—three successful businesses built on honesty—I knew I had to choose him. His work ethic is contagious. Oxy Flo didn't just install a roof; they restored my faith in the industry."</p>
+                        <div class="client-info">
+                            <img src="https://placehold.co/100x100/1a3a5e/ffffff?text=TK" alt="Thomas Kim" class="client-avatar">
+                            <div>
+                                <div class="client-name">Thomas K.</div>
+                                <div class="client-role">Homeowner & Oxy Flo Client</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Cards Section -->
+    <section class="experience-section">
+        <div class="container">
+            <h2 class="section-title text-center">The Oxy Flo Advantage</h2>
+            <p class="text-center mb-5" style="font-size: 1.2rem; color: #666;">We bring the lessons learned from our founder's past successes to every project.</p>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <img src="https://hansons.com/wp-content/uploads/2020/04/residential-roofing-700x400.jpg" alt="Residential Roofing Project" class="experience-img">
+                        <div class="experience-body">
+                            <span class="experience-badge">Legacy Quality</span>
+                            <h5 class="experience-title">Uncompromising Standards</h5>
+                            <p class="experience-desc">We apply the rigorous quality control standards from our founder's previous ventures to every material and installation. No shortcuts, no compromises.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <img src="https://temaroofingservices.com/wp-content/uploads/2023/05/A-buildings-recently-installed-commercial-metal-roofing-1210x423.jpg" alt="Commercial Roofing Project" class="experience-img">
+                        <div class="experience-body">
+                            <span class="experience-badge">Proven Expertise</span>
+                            <h5 class="experience-title">Decades of Experience</h5>
+                            <p class="experience-desc">With over 15 years of hands-on industry experience, our team understands the nuances of roofing in diverse climates and for all building types.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="experience-card">
+                        <img src="https://www.roofings.in/blog/wp-content/uploads/2024/09/stone-coated-sheets-high-quality.jpeg" alt="Stone Coated Roofing Close-up" class="experience-img">
+                        <div class="experience-body">
+                            <span class="experience-badge">Customer First</span>
+                            <h5 class="experience-title">Transparent Communication</h5>
+                            <p class="experience-desc">We believe in clear, honest communication from the first quote to the final walkthrough. No hidden fees, no surprises, just straightforward service.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as homepage) -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="footer-logo">Oxy<span>Flo</span></div>
+                    <p>Professional roofing solutions built on integrity, experience, and unmatched quality.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Information</h5>
+                    <div class="footer-links">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> OXY FLO Roofings, Vallapuzha, Kerala</p>
+                        <p><i class="fas fa-phone mr-2"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope mr-2"></i> info@oxyflo.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="parts.html">Parts & Materials</a>
+                        <a href="testimonials.html">Testimonials</a>
+                        <a href="contact.html">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Oxy Flo Roofing. All Rights Reserved. | Designed with passion for excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
